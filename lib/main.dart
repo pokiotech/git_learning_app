@@ -106,7 +106,7 @@ class _MyHomePageState extends State<MyHomePage> {
           mainAxisAlignment: .center,
           children: [
             Text(
-              'Customer Management',
+              'Customer Management dashboard',
               style: TextStyle(fontSize: 24),
             ),
             const Text('You have pushed the button this many times:'),
