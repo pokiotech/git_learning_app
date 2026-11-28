@@ -106,6 +106,10 @@ class _MyHomePageState extends State<MyHomePage> {
           mainAxisAlignment: .center,
           children: [
             Text(
+              'Analytics Dashboard',
+              style: TextStyle(fontSize: 24),
+            ),
+            Text(
               'Customer & Product Management',
               style: TextStyle(fontSize: 24),
             ),
